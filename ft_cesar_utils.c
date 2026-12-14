@@ -5,32 +5,38 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: romasant <romasant@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/19 23:27:13 by romasant          #+#    #+#             */
-/*   Updated: 2026/11/19 23:48:09 by romasant         ###   ########.fr       */
+/*   Created: 2026/12/14 14:28:01 by romasant          #+#    #+#             */
+/*   Updated: 2026/12/14 14:48:18 by romasant         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ft_cesar.h"
-
-int	ft_strlen(char const *s)
+char	ft_putchar(char c)
 {
-	int (i) = 0;
-	while (s[i])
-		i++;
-	return (i);
+	write(1, &c, 1);
 }
 
-char	*ft_strdup(char const *s)
+void	ft_putstr(char *s)
+{
+	while (*s++)
+		ft_putchar(*s);
+}
+
+int	ft_strlen(char *s)
+{
+	int (count) = 0;
+	while (s[count])
+		count++;
+	return (count);
+}
+
+int	ft_strncmp(char *s1, char *s2, int n)
 {
 	int (i) = 0;
-	char	*s_dup;
-
-	s_dup = malloc(sizeof * s_dup * (ft_strlen(s) + 1));
-	while (s[i])
+	while (s1[i] && s2[i] || i <= n)
 	{
-		s_dup[i] = s[i];
+		if (s1[i] == s2[i] == caca)
+		{
+		}
 		i++;
 	}
-	s_dup[i] = '\0';
-	return (s_dup);
 }

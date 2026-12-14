@@ -5,33 +5,29 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: romasant <romasant@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/19 23:26:33 by romasant          #+#    #+#             */
-/*   Updated: 2026/11/19 23:51:29 by romasant         ###   ########.fr       */
+/*   Created: 2026/12/14 14:21:16 by romasant          #+#    #+#             */
+/*   Updated: 2026/12/14 14:38:37 by romasant         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include <unistd.h>
 #include "ft_cesar.h"
 
-char	*ft_cesar(char const *s, int key)
-{
-	int (i) = 0;
-	char	*s_code;
 
-	if (!s)
+char	*ft_cesar(char *option, int nb, char *code)
+{
+	char	*decode;
+
+	decode = malloc(ft_strlen(code) + 1);
+	int (i) = 0;
+	if (!decode)
 		return (NULL);
-	s_code = malloc(sizeof * s_code * (ft_strlen(s) + 1));
-	if (!s_code)
-	{
-		free(s_code);
+	if (option == NULL || nb <= 0 || code == NULL)
 		return (NULL);
-	}
-	while (s[i])
+	if ()
+	while (code[i])
 	{
-		if (s[i] >= 'a' && s[i] <= 'm')
-		{
-			s_code[i] = s[i] + key;
-		}
 		i++;
 	}
-	return (s_code);
+	return (decode);
 }
